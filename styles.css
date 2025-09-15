@@ -1,0 +1,118 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  line-height: normal;
+}
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: url("./assets/Day\ 1577\ Collections\ List\ UI\ Design.svg") no-repeat;
+  background-size: cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Poppins;  
+}
+.background {
+  object-fit: cover;
+}
+.container {
+  padding: 62px;
+  gap: 56px;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 26px;
+  background: #EFF0F1;
+  box-shadow: 0 76px 27px 0 rgba(6, 27, 82, 0.10);
+  }
+  .description {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  }
+  .h1 {
+  color: var(--0-e-0-e-38, #0E0E38);
+  font-family: Merriweather;
+  font-weight: 700;
+  }
+  .collections-box {
+    display: flex; 
+    flex-direction: row;
+    gap: 10px;
+  }
+  .collections {
+  padding: 10px;
+  border: none;
+
+  color: var(--0-e-0-e-38, #0E0E38);
+  font-size: 16px;
+  font-weight: 500;
+
+  border-radius: 8px;
+  background: #FFF;
+  }
+  .content-box {
+  display: flex;
+  gap: 64px;
+  }
+  .content {
+  display: flex;
+  padding: 24px;
+  flex-direction: column;
+  gap: 24px;
+
+  border-radius: 32px;
+  background: #FFF;
+  }
+  .main-image {
+    width: 100%;
+    max-width: 389px;
+    margin-bottom: 16px;
+    
+    border-radius: 24px;
+    background: url(<path-to-image>) lightgray 50% / cover no-repeat;
+  }
+  .sub-image-box {
+    display: flex;
+    flex-direction: row;
+    gap: 16px; 
+  }
+  .sub-image {
+    width: 100%;
+    max-width: 119px;
+    height: 97px;
+    flex-shrink: 0;
+
+    border-radius: 24px;
+    background: url(<path-to-image>) lightgray 50% / cover no-repeat;
+  }
+  .info-box {
+    display: flex;
+    width: 100%;
+    max-width: 389px;
+    align-items: center;
+    gap: 16px;
+  }
+  .info {
+    flex: 1 0 0;
+    color: var(--0-e-0-e-38, #0E0E38);
+    font-weight: 500;
+  }
+  .bottom-right {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .icon {
+    width: 31px;
+    height: 31px;
+  }
+  .number {
+    color: var(--0-e-0-e-38, #0E0E38);
+    font-size: 16px;
+    font-weight: 500;
+    align-items: center;
+  }
